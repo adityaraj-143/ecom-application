@@ -29,7 +29,7 @@ management:
 eureka:
   client:
     serviceUrl:
-      defaultZone: http://localhost:8761/eureka
+      defaultZone: http://eureka:8761/eureka
     fetch-registry: true
     register-with-eureka: true
   instance:
@@ -43,7 +43,7 @@ keycloak:
   admin:
     username: user
     password: user
-    server-url: http://localhost:8443
+    server-url: http://keycloak:8443
     realm: ecom_app
     client-id: admin-cli
-    client-uid: 507cda94-5d37-4ae3-a83b-65f592ea48d3
+    client-uid: ed5fc3a4-19e8-49e8-83d6-853e2fea4aac

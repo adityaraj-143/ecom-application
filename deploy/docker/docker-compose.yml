@@ -80,7 +80,7 @@ services:
       - RABBITMQ_VHOST=${RABBITMQ_VHOST}
       - RABBITMQ_PASS=${RABBITMQ_PASS}
     volumes:
-      - ./configserver/src/main/resources/config:/config
+      - ./../../configserver/src/main/resources/config:/config
 
   eureka:
     build: ../../eureka

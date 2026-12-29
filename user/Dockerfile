@@ -1,4 +1,5 @@
-FROM ubuntu:latest
-LABEL authors="aditya"
-
-ENTRYPOINT ["top", "-b"]
+FROM eclipse-temurin:23-jdk-ubi9-minimal
+WORKDIR /app
+COPY target/*.jar app.jar
+EXPOSE 8082
+ENTRYPOINT ["java", "-jar", "app.jar"]

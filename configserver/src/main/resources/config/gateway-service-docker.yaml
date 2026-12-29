@@ -38,10 +38,20 @@ resilience4j:
         limit-refresh-period: 4s
         limit-for-period: 2
 
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://eureka:8761/eureka
+    fetch-registry: true
+    register-with-eureka: true
+  instance:
+    prefer-ip-address: true
+    instance-id: ${spring.application.name}:${server.port}
+
 #Security
   spring:
     security:
       oauth2:
         resourceserver:
           jwt:
-            issuer-uri: http://localhost:8443/realms/ecom_app
+            issuer-uri: http://keycloak:8443/realms/ecom_app
